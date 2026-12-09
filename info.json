@@ -1,0 +1,53 @@
+{
+  "version": 0.1,
+  "dlcs": {
+    "dlc_balkan_e": {
+      "Name": "Euro Truck Simulator 2 - Road to the Black Sea",
+      "File": "dlc_balkan_e.scs"
+    },
+    "dlc_balkan_w": {
+      "Name": "Euro Truck Simulator 2 - West Balkans",
+      "File": "dlc_balkan_w.scs"
+    },
+    "dlc_balt": {
+      "Name": "Euro Truck Simulator 2 - Beyond the Baltic Sea",
+      "File": "dlc_balt.scs"
+    },
+    "dlc_bus": {
+      "Name": "Euro Truck Simulator 2 - Coaches",
+      "File": "dlc_bus.scs"
+    },
+    "dlc_east": {
+      "Name": "Euro Truck Simulator 2 - Going East!",
+      "File": "dlc_east.scs"
+    },
+    "dlc_fr": {
+      "Name": "Euro Truck Simulator 2 - Vive la France!",
+      "File": "dlc_fr.scs"
+    },
+    "dlc_greece": {
+      "Name": "Euro Truck Simulator 2 - Greece",
+      "File": "dlc_greece.scs"
+    },
+    "dlc_iberia": {
+      "Name": "Euro Truck Simulator 2 - Iberia",
+      "File": "dlc_iberia.scs"
+    },
+    "dlc_iceland": {
+      "Name": "Euro Truck Simulator 2 - Iceland",
+      "File": "dlc_iceland.scs"
+    },
+    "dlc_it": {
+      "Name": "Euro Truck Simulator 2 - Italia",
+      "File": "dlc_it.scs"
+    },
+    "dlc_north": {
+      "Name": "Euro Truck Simulator 2 - Scandinavia",
+      "File": "dlc_north.scs"
+    },
+    "dlc_polar": {
+      "Name": "Euro Truck Simulator 2 - Nordic Horizons",
+      "File": "dlc_polar.scs"
+    }
+  }
+}
