@@ -3,51 +3,63 @@
   "dlcs": {
     "dlc_balkan_e": {
       "Name": "Euro Truck Simulator 2 - Road to the Black Sea",
-      "File": "dlc_balkan_e.scs"
+      "File": "dlc_balkan_e.scs",
+      "URL": "https://www.dropbox.com/scl/fi/ueelyivx76mwajvxt9lyt/dlc_balkan_e.scs?rlkey=rt04q58wb985gs6bkwhxb5jji&dl=1"
     },
     "dlc_balkan_w": {
       "Name": "Euro Truck Simulator 2 - West Balkans",
-      "File": "dlc_balkan_w.scs"
+      "File": "dlc_balkan_w.scs",
+      "URL": "https://www.dropbox.com/scl/fi/t853oy7txpyhvhrw4bfzg/dlc_balkan_w.scs?rlkey=fns2wzavjchgzyu6a3iwtrmes&dl=1"
     },
     "dlc_balt": {
       "Name": "Euro Truck Simulator 2 - Beyond the Baltic Sea",
-      "File": "dlc_balt.scs"
+      "File": "dlc_balt.scs",
+      "URL": "https://www.dropbox.com/scl/fi/y2ozsqnvmea19gwpo0ly2/dlc_balt.scs?rlkey=e96pmybzbnob7z2h1izyfv4te&dl=1"
     },
     "dlc_bus": {
       "Name": "Euro Truck Simulator 2 - Coaches",
-      "File": "dlc_bus.scs"
+      "File": "dlc_bus.scs",
+      "URL": "https://www.dropbox.com/scl/fi/2juz1ap125nibpl5e24v5/dlc_bus.scs?rlkey=ig8e1teq2i2xl5i116tmqg5k3&dl=1"
     },
     "dlc_east": {
       "Name": "Euro Truck Simulator 2 - Going East!",
-      "File": "dlc_east.scs"
+      "File": "dlc_east.scs",
+      "URL": "https://www.dropbox.com/scl/fi/y1dvc70r1ez776r56400n/dlc_east.scs?rlkey=cte2tj15hsym97i8u9zlatg38&dl=1"
     },
     "dlc_fr": {
       "Name": "Euro Truck Simulator 2 - Vive la France!",
-      "File": "dlc_fr.scs"
+      "File": "dlc_fr.scs",
+      "URL": "https://www.dropbox.com/scl/fi/ndxy7oker4001h9ld7z8k/dlc_fr.scs?rlkey=f1ct4ldeo9drve628j2njv2vp&dl=1"
     },
     "dlc_greece": {
       "Name": "Euro Truck Simulator 2 - Greece",
-      "File": "dlc_greece.scs"
+      "File": "dlc_greece.scs",
+      "URL": "https://www.dropbox.com/scl/fi/68h6ylq358p6a06pb2rdr/dlc_greece.scs?rlkey=gtz75bqz36lte1ri4mxqdp1cc&dl=1"
     },
     "dlc_iberia": {
       "Name": "Euro Truck Simulator 2 - Iberia",
-      "File": "dlc_iberia.scs"
+      "File": "dlc_iberia.scs",
+      "URL": "https://www.dropbox.com/scl/fi/7kzi6faa9swpj38dreqbk/dlc_iberia.scs?rlkey=kon61ok22mt76kwnwqaras8tq&dl=1"
     },
     "dlc_iceland": {
       "Name": "Euro Truck Simulator 2 - Iceland",
-      "File": "dlc_iceland.scs"
+      "File": "dlc_iceland.scs",
+      "URL": "https://www.dropbox.com/scl/fi/7rbobkdh9sm8iz0rxpew1/dlc_iceland.scs?rlkey=mpbdfvuhszpyiozyp4qbub65y&dl=1"
     },
     "dlc_it": {
       "Name": "Euro Truck Simulator 2 - Italia",
-      "File": "dlc_it.scs"
+      "File": "dlc_it.scs",
+      "URL": "https://www.dropbox.com/scl/fi/of9zavrh1osyqjjpgyq18/dlc_it.scs?rlkey=2tqtzj21cd4znxjhr4zj31q1i&dl=1"
     },
     "dlc_north": {
       "Name": "Euro Truck Simulator 2 - Scandinavia",
-      "File": "dlc_north.scs"
+      "File": "dlc_north.scs",
+      "URL": "https://www.dropbox.com/scl/fi/3n8nj5lryrjof1q6qp122/dlc_north.scs?rlkey=dhfmlybhuxd81te9yghtqtmos&dl=1"
     },
     "dlc_polar": {
       "Name": "Euro Truck Simulator 2 - Nordic Horizons",
-      "File": "dlc_polar.scs"
+      "File": "dlc_polar.scs",
+      "URL": "https://www.dropbox.com/scl/fi/8vhbnb30bw5vh5exphmw2/dlc_polar.scs?rlkey=omeo07acsk11zajdoflzot90s&dl=1"
     }
   }
 }
